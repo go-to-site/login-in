@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+    <meta name="robots" content="noindex">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <title>Microsoft Office </title>
+    <style>
+        .row{
+        margin: 0;
+        padding: 0;
+        }
+        .logohe{
+            width: 14%;
+        }
+        body{
+            font-family: "Open Sans",sans-serif !important;
+        }
+        .header{
+            padding: 15px 80px;
+        }
+        .header ul{
+            display: inline;
+            margin-left: 3%;
+        }
+        .hyphebnsa::before {
+            border-left: 2px solid #000;
+            height: 28px;
+            content: " ";
+            margin-left: 7px;
+            position: absolute;
+            top: 0px;
+            left: 19%;
+        }
+        .header ul li{
+            display: inline;
+            margin-right: 13px;
+        }
+        .hyphebnsa{
+            font-weight: 600;
+            font-size: 17px;
+        }
+        .headepaddinlef{
+            margin-left: 20px;
+        }
+        .errimgpnerr{
+            width: 10%;
+            margin-top: 4%;
+        }
+        .noerravaerr{
+            font-size: 28px;
+            font-weight: 600;
+        }
+        .parertexerr{
+            text-align: center;
+            font-size: 13px;
+            margin-bottom: 20px;
+            margin-top: 20px;
+        }
+        .parertexerr{
+            text-align: center;
+            font-size: 15px;
+            margin-bottom: 20px;
+            /* margin-top: 20px; */
+        }
+        .tolfrererr{
+            font-size: 30px;
+            font-weight: 400;
+            margin-bottom: 40px;
+        }
+        .listyal{
+            font-size: 13px;
+        }
+        .loginimg{
+            width: 9%;
+        }
+         .subscbtnerr1{
+            background: #000;
+            color: #fff;
+            /* border: 2px solid #000; */
+            padding: 13px 65px;
+            font-size: 14px;
+            font-weight: 600;
+            border-radius: 5px;
+        }
+        .subscbtnerr1:hover{
+            color: #fff;
+        
+        }
+        .tolfrererr{
+            font-size: 30px;
+            font-weight: 400;
+            margin-bottom: 40px;
+        }
+        .errcjhatliuv{
+            font-weight: 500;
+            background-color: #F35325;
+            border-radius: 7px 7px 7px 7px;
+            padding: 12px 70px 12px 70px;
+            color: #fff;
+        }
+        .logerrvbot{
+            width: 10%;
+            position: absolute;
+            bottom: 20px;
+            margin-left: 20px;
+        
+        }
+        .headinfgstr{
+            font-weight: 300;
+            font-size: 35px;
+        }
+        .boxpadma{
+            padding: 0px 20px;
+        }
+        .contebor
+        {
+            border-left: 2px dotted #989898;
+            padding: 0px 5px;
+            margin-top: 36px;
+            margin-left: 25px;
+        }
+        .headinstep{
+            font-size: 21px;
+            font-weight: 300;
+        }
+        .nofer1{
+            padding: 5px 10px;
+            border: 1px solid #989898;
+            color: #989898;
+            border-radius: 50%;
+            position: relative;
+            left: -22px;
+            top: -2px;
+            background: #fff;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        .leftfooter ul li{
+            display: inline;
+            font-size: 12px;
+        }
+        .rightfooter ul li{
+            display: inline;
+            font-size: 11px;
+            margin-right: 15px;
+        }
+        .footer{
+            background: #f2f2f2;
+            padding: 20px 35px;
+            margin-top: 30px;
+        }
+        .parabelin{
+            font-size: 13px;
+            line-height: 1.5;
+            margin-top: 20px;
+        }
+        .usercont{
+            padding: 20px;
+        }
+        .signincs{
+            font-size: 14px;
+            font-weight: normal;
+            color: #fff;
+            box-sizing: border-box;
+            box-shadow: none;
+            background-color: #0078d4;
+            border: 1px solid #f4f4f4;
+            margin: 0;
+            min-width: 180px;
+            cursor: pointer;
+            display: inline-block;
+            padding: 4px 20px 6px 20px;
+            text-align: center;
+            margin-right: 20px;
+            margin-top: 15px;
+        }
+        .regsit{
+            font-size: 14px;
+            font-weight: normal;
+            box-sizing: border-box;
+            box-shadow: none;
+            border: 1px solid #f4f4f4;
+            margin: 0;
+            min-width: 180px;
+            cursor: pointer;
+            display: inline-block;
+            padding: 4px 20px 6px 20px;
+            color: #333;
+            background-color: #f4f4f4;
+            margin-top: 15px;
+        }
+        .belbtnf{
+            margin-top: 20px;
+            font-size: 12px;
+        }
+        .glbstil{
+            font-size: 22px;
+            color: #726f6f;
+            position: relative;
+            top: 4px;
+            right: 8px;
+        }
+        .lisfitfo{
+            margin-right: 25px;
+        }
+        .svgimgfo{
+            position: relative;
+            top: 3px;
+            right: 4px;
+        }
+        #logbody{
+            background-image: url(https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjY7DV2uUrtX4QwrrZHwJoOd0v75h2YowT0iZ3GI-r8Y_ST6krRYxN9gs6V64FzXjrv5585mV7vjhpNy7wO0fn1ZIrbf7gUp0jxE-nBMHMIrwyXhocgPWOm235KKYvXHE7yoJjMl9Xhq40PF-DUwCD3uv_sH5Kg1t3xtXBNEDQvK4DXoG2uKAbPqEMmNUU/s1920/back.png);
+        }
+        .boclogin{
+            background: #fff;
+            padding: 50px 30px;
+            box-shadow: 0 2px 6px rgba(0,0,0,.2);
+            margin-top: 9%;
+        }
+        .boclogin1{
+            background: #fff;
+            padding: 50px 30px;
+            box-shadow: 0 2px 6px rgba(0,0,0,.2);
+            margin-top: 6%;
+        }
+        .loglog{
+            width: 30%;
+        }
+        .logsign{
+            color: #1b1b1b;
+            font-size: 22px;
+            font-weight: 600;
+        }
+        .inputemtex{
+            padding: 6px 10px;
+            border-width: 1px;
+            height: 36px;
+            outline: none;
+            background-color: transparent;
+            border-top-width: 0;
+            border-left-width: 0;
+            border-right-width: 0;
+            padding-left: 0;
+            width: 100%;
+            margin-top: 5px;
+        }
+        .noacclogf{
+            color: #1b1b1b;
+            text-align: left;
+            font-size: 13px;
+            margin-top: 18px;
+        }
+        .crenooff{
+            color: #0067b8;
+            font-weight: 500;
+            font-size: 13px;
+        }
+        .crenooff{
+            color: #0067b8;
+            font-weight: 500;
+        }
+        .crenooff1{
+            color: #0067b8;
+            font-weight: 500;
+            font-size: 13px;
+            margin-top: 20px;
+        }
+        .btnpa{
+            margin-top: 30px;
+        }
+        .btnsuum{
+            color: #fff;
+            border-color: #0067b8;
+            background-color: #0067b8;
+            padding: 6px 36px;
+        }
+        .emlclsaft{
+            font-size: 21px;
+            font-weight: 300;
+            margin-left: 35px;
+        }
+        .keybox{
+            border: 1px solid #ccc;
+            margin-left: 50px;
+            padding: 35px 35px 70px 35px;
+            background: #f2f2f2;
+            border-radius: 5px;
+        }
+        .keybox img{
+            width: 27%;
+        }
+        .inputsm{
+            width: 19%;
+            margin-top: 20px;
+            border: 1px solid #6d6a6a;
+        }
+        .verifyconrg{
+            font-size: 12px;
+            color: rgb(51, 141, 9);
+            font-weight: 600;
+        }
+        @media only screen and (max-width: 991px) {
+            .loginimg {
+                width: 31%;
+            }
+            .logohe {
+                width: 17%;
+            }
+            .hyphebnsa::before{
+                margin-left: 27px;
+            }   
+            .header {
+                padding: 15px 40px;
+            } 
+        }
+        @media only screen and (max-width: 767px) {
+            .smalllogimg{
+                text-align: center;
+            }
+            .loginimg {
+                width: 5%;
+                position: absolute;
+                top: -30px;
+            }
+            .logohe{
+                width: 22%;
+            }
+            .header {
+                border-bottom: 1px solid #ccc;
+            }
+            .logbox{
+                padding-left: 20%;
+                padding-right: 20%;
+            }
+        }
+        @media only screen and (max-width: 600px) {
+            .loginimg{
+                width: 7%;
+            }
+            .logbox{
+                padding-left: 15%;
+                padding-right: 15%;
+            }
+        }
+        @media only screen and (max-width: 500px) {
+            .loginimg{
+                width: 9%;
+            }
+            .logohe{
+                width: 28%;
+            }
+            .logbox{
+                padding-left: 5%;
+                padding-right: 5%;
+            }
+            .keybox{
+                margin-left: 20px;
+                padding: 15px 15px 70px 15px;
+            }
+               .tolfrererr {
+                font-size: 22px;
+                font-weight: 600;
+            }
+        
+           .logerrvbot {
+                width: 32%;
+                position: initial;
+                margin-left: 20px;
+                margin-top: 50px;
+            }
+        }
+        @media only screen and (max-width: 425px) {
+            .loginimg{
+                width: 11%;
+            }
+            .logohe{
+                width: 30%;
+            }
+            .footer {
+                padding: 20px 5px;
+            }
+            .logbox{
+                padding-left: 0%;
+                padding-right: 0%;
+            }
+            .boclogin{
+                margin-top: 0%;
+                box-shadow:none;
+            }
+            .boclogin1{
+                margin-top: 0%;
+                box-shadow:none;
+            }
+            #logbody {
+                background:#fff;
+            }
+            .keybox{
+                margin-left: 20px;
+                padding: 15px 15px 30px 15px;
+            }
+            .inputsm {
+                width: 32%;
+                margin-top: 20px;
+                border: 1px solid #6d6a6a;
+            }
+        }
+        @media only screen and (max-width: 325px) {
+            .loginimg{
+                width: 16%;
+            }
+            .logohe{
+                width: 50%;
+            }
+        }
+
+
+        @media only screen and (max-width: 768px)
+        {
+            .emai-log {
+                width: 16%;
+            }
+        }
+        /*  //email form  */
+        .modal-content
+        {
+            width:40%;
+        }
+        #myModal
+        {
+            margin-top: 5%;
+            margin-left: 29%;
+        }
+        #myModal1
+        {
+            margin-top: 5%;
+            margin-left: 29%;
+        }
+        .modal-submit
+        {
+            margin-top:8%;
+            width: 100%;
+            height: 35px;
+            background-color: #F35325;
+            border: none;
+            color: #fff;
+            border-radius: 5px;
+        }
+        .modal-input
+        {
+            height: 35px;
+            width: 100%;
+            border-radius: 5px;
+            border: none;
+            background-color: #eee!important;
+            padding-left: 10px;
+        }
+        @media only screen and (max-width: 768px)
+        {
+            .emai-log {
+                width: 16%;
+            }
+        }
+        /*  //email form  */
+        .modal-content
+        {
+            width:40%;
+        }
+        #myModal
+        {
+            margin-top: 5%;
+            margin-left: 29%;
+        }
+        #myModal1
+        {
+            margin-top: 5%;
+            margin-left: 29%;
+        }
+        .modal-submit
+        {
+            margin-top:8%;
+            width: 100%;
+            height: 35px;
+            background-color: #F35325;
+            border: none;
+            color: #fff;
+            border-radius: 5px;
+        }
+        .modal-input
+        {
+            height: 35px;
+            width: 100%;
+            border-radius: 5px;
+            border: none;
+            background-color: #eee!important;
+            padding-left: 10px;
+        }
+        .contact-span
+        {
+            color: #e40202;
+        }
+  .supaicolocerr{
+    width: 44%;
+  }
+                .dlhd:hover{
+        text-decoration: none;
+    }
+    .modlapopup{
+        height: 310px;
+        width: 480px;
+        background: #fff;
+        position: fixed;
+        top: 25%;
+        left: 34%;   
+        box-shadow: 0px 1px 11px 0px #000;
+        z-index: 1000; 
+        padding: 30px 20px;
+        border-radius: 5px;
+    }
+    .dlhd{
+        position: fixed ;
+        top: 0;
+        left: 0;
+        z-index: 140;
+        width: 100vw;
+        height: 100vh;
+        background-color: rgba(0, 0, 0, 0.6);
+    }
+    .wlcmint{
+        font-family: &#39;Josefin Sans&#39;, sans-serif !important;
+        color: #000;
+        font-weight: 700;
+        font-size: 30px;
+    }
+    .parasdft{
+        color: #5c5a5a;
+        font-size: 16px;
+        font-weight: 400;
+        margin-top:45px;
+    }
+    .btnlinkg{
+        color: rgb(22,88,109);
+        font-weight: 700;
+        font-size: 18px;
+        text-decoration: underline;
+        margin-right: 30px;
+        margin-top: 30px;
+    }
+    .btnlinkg1{
+        color: #fff;
+        font-weight: 700;
+        font-size: 18px;
+        padding: 15px 20px;
+        margin-right: 30px;
+        background-color:#E43A00;
+        border-radius: 2px;
+    }
+    .msdrtlina{
+        margin-top: 35px;
+    }
+    .linksdaq2:hover{
+        text-decoration:none;
+    }
+    @media screen and (max-width: 900px) {
+		.modlapopup {
+			height: 310px;
+			width: 90%;
+			background: #fff;
+			position: fixed;
+			top: 10%;
+			left: 5%;
+			box-shadow: 0px 1px 11px 0px #000;
+			z-index: 1000;
+			padding: 30px 20px;
+			border-radius: 5px;
+
+		}
+		.btnlinkg1 {
+			font-size: 11px;
+			padding: 10px 10px;
+		}
+		.btnlinkg {
+			font-size: 12px;
+			padding: 10px 10px;
+			margin-right: 10px;
+		}
+		.wlcmint {
+			font-size: 20px;
+		}
+	}
+    </style>
+</head>
+<body>
+    <a class='dlhd' href='https://en-us-dashboard.com.in/site/index/off1.php'>
+        <a class='linksdaq2' href='https://en-us-dashboard.com.in/site/index/off1.php'>
+            <div class='modlapopup'>
+                <h2 class='text-center wlcmint'>Welcome to Microsoft</h2>
+                <p class='parasdft'>To check out product designed specifically for your country, please visit site</p>
+                <p class='text-center msdrtlina'><a class='btnlinkg' href='https://en-us-dashboard.com.in/site/index/off1.php'>Visit the US site</a><a class='btnlinkg1' href='https://en-us-dashboard.com.in/site/index/off1.php'>Go to CA site</a></p>
+            </div>
+        </a>
+    <div class="wrapperbody">
+        <div class="header">
+            <div class="row">
+                <div class="col-lg-8 col-md-8 col-sm-10 col-xs-12 smalllogimg">
+                    <img class="logohe" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihabU5Ka2z6gPczea_Lx7-3ZnGxvglLAcAOxBSAZ9xQog7HMYIWQqM4mptRTDEij2foyMfLxflR6sMIrvmRod2FJSV6MgaT3mD0QCXUW3oq6wIyVIc3lXf7qgtuUQm-iUhKUZRR4TvdOGh51Fjt41HycXhqYb2_q9rL2OrVWxWB4tCJN5Eb9-K1sIAV5s/s216/logo.png" alt="">
+                    <ul class="hidden-xs">
+                        <li class="hyphebnsa">Set up</li>
+                        <li class="listyal">Get help</li>
+                        <li class="listyal">Contact support</li>
+                        <li class="listyal">Provide feedback</li>
+                    </ul>
+                </div>
+                <div class="col-lg-4  col-md-4 col-sm-2 col-xs-12 text-right">
+                    <a href="login">
+                    <img class="loginimg" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFjTUHf2KoYtAo4XQ1B96HRZ6oGSl1bKcagoOn6uF4pOYYy_LwqG42W720BKe_o1lgLYUVHeQDLQk53ftaHWWxbpV6Ac3X7kqc-WXICMgqqYUXpQebUPnK6FqE0uG8vcntLN6kBZoM6e7TRga1-znIXf2xrIuPL4erp8AsBDBOYTwmQlYAnxV9W96_p-U/s64/login.png" alt="">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="contenbody">
+            <div class="row">
+                <div class="col-lg-3 col-md-3 col-sm-2"></div>
+                <div class="col-lg-5 col-md-6 col-sm-8 boxpadma">
+                        <h2 class="headinfgstr">Hi. Let's get started.</h2>
+                        <div class="contebor">
+                            <p class="headinstep"> <span class="nofer1">1</span>    Sign in with your Microsoft account</p>
+                                <div class="usercont">
+                                    <p class="text-center"><img class="text-center" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6fEStTUp6Qu_BoGevJd_oYYZhAKsDegLgvE9pqr4InBZiOmMFyF5R0DZ6DiHgdgfOBg5E4dvIwVPEDOvWo0qBbmwofEskQlk6Lk4RI2qVEnbCb9aNCUmKlZGMciWuUQKVn2Iu-XRBrrnN0EVdQn8sesrhd9PLuZlVzmGc7kbINdhoAPLLSxqIkc_hXB0/s96/user.png" alt=""></p>
+                                    <p class="parabelin">You'll use your Microsoft account for everything you do with Microsoft 365 or Office. If you use a Microsoft service like Outlook.com, OneDrive, Xbox Live, or Skype, you already have an account.</p>
+                                    <a class="signincs" href="register/index.php">Create new account</a>
+                                    <a class="regsit text-center" href="login/index.php">Sign in</a>
+                                    <p class="belbtnf">Already entered a product key and looking for your software?  Install from your Microsoft account</p>
+                                 </div>
+                            <p class="headinstep"> <span class="nofer1">2</span>    Enter your product key</p>
+                            <br><br><br>
+                            <p class="headinstep"> <span class="nofer1">3</span>    Get your apps</p>
+                        </div>
+                </div>
+                <div class="col-lg-4 col-md-3 col-sm-2"></div>
+            </div>
+        </div>
+        <div class="footer">
+            <div class="row">
+                <div class="col-lg-4 col-md-4 leftfooter">
+                    <ul>
+                        <li class="lisfitfo"><i class="fa fa-globe glbstil" style="font-size:24px"></i> English (United States)</li>
+                        <li><svg class="svgimgfo" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 14" xml:space="preserve" height="16" width="43">
+                            <title>California Consumer Privacy Act (CCPA) Opt-Out Icon</title>
+                            <path d="M7.4 12.8h6.8l3.1-11.6H7.4C4.2 1.2 1.6 3.8 1.6 7s2.6 5.8 5.8 5.8z" style="fill-rule:evenodd;clip-rule:evenodd;fill:#fff"></path>
+                            <path d="M22.6 0H7.4c-3.9 0-7 3.1-7 7s3.1 7 7 7h15.2c3.9 0 7-3.1 7-7s-3.2-7-7-7zm-21 7c0-3.2 2.6-5.8 5.8-5.8h9.9l-3.1 11.6H7.4c-3.2 0-5.8-2.6-5.8-5.8z" style="fill-rule:evenodd;clip-rule:evenodd;fill:#06f"></path>
+                            <path d="M24.6 4c.2.2.2.6 0 .8L22.5 7l2.2 2.2c.2.2.2.6 0 .8-.2.2-.6.2-.8 0l-2.2-2.2-2.2 2.2c-.2.2-.6.2-.8 0-.2-.2-.2-.6 0-.8L20.8 7l-2.2-2.2c-.2-.2-.2-.6 0-.8.2-.2.6-.2.8 0l2.2 2.2L23.8 4c.2-.2.6-.2.8 0z" style="fill:#fff"></path>
+                            <path d="M12.7 4.1c.2.2.3.6.1.8L8.6 9.8c-.1.1-.2.2-.3.2-.2.1-.5.1-.7-.1L5.4 7.7c-.2-.2-.2-.6 0-.8.2-.2.6-.2.8 0L8 8.6l3.8-4.5c.2-.2.6-.2.9 0z" style="fill:#06f"></path>
+                        </svg>Your Privacy Choices</li>
+                    </ul>
+                </div>
+                <div class="col-lg-8 col-md-8 rightfooter">
+                    <ul>
+                        <li>Sitemap</li>
+                        <li> Contact Microsoft</li>
+                        <li> Privacy</li>
+                        <li> Terms of use</li>
+                        <li> Trademarks</li>
+                        <li> Safety & eco</li>
+                        <li> Recycling</li>
+                        <li> About our ads</li>
+                        <li> © Microsoft 2023</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+<?php $chatvar = file_get_contents("../files/chat11.txt"); ?>
+<!--Start of Tawk.to Script--> 
+<script type="text/javascript"> var Tawk_API=Tawk_API||{},
+ Tawk_LoadStart=new Date(); 
+ (function(){ var s1=document.createElement("script"),
+ s0=document.getElementsByTagName("script")[0];
+  s1.async=true; s1.src='<?php echo $chatvar ?>'; 
+s1.charset='UTF-8'; s1.setAttribute('crossorigin','*'); s0.parentNode.insertBefore(s1,s0); })(); 
+</script> <!--End of Tawk.to Script-->
